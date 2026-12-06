@@ -1,0 +1,38 @@
+[
+  {
+    "img": "hero.webp",
+    "source_file": "photos/5/2.jpg",
+    "width": 1400,
+    "quality": 72,
+    "alt": "White Dave & Kelly's service van with red lettering and a ladder rack",
+    "by_owner": true,
+    "author": "Dave & Kelly's Heating and Cooling"
+  },
+  {
+    "img": "work-1.webp",
+    "source_file": "photos/5/1.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Gas furnace with white PVC vent pipes installed in a basement",
+    "by_owner": true,
+    "author": "Dave & Kelly's Heating and Cooling"
+  },
+  {
+    "img": "work-2.webp",
+    "source_file": "photos/5/5.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Outdoor air conditioning condenser on a pad beside a house with white siding",
+    "by_owner": true,
+    "author": "Dave & Kelly's Heating and Cooling"
+  },
+  {
+    "img": "work-3.webp",
+    "source_file": "photos/5/3.jpg",
+    "width": 900,
+    "quality": 72,
+    "alt": "Furnace with sheet-metal ductwork installed in an unfinished basement",
+    "by_owner": true,
+    "author": "Dave & Kelly's Heating and Cooling"
+  }
+]
